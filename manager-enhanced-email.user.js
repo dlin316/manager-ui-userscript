@@ -1,12 +1,12 @@
 // ==UserScript==
 // @name         Manager Enhanced Email
-// @namespace    https://github.com/dlin316/manager-enhanced-email
-// @version      1.1.1
+// @namespace    https://github.com/dlin316/manager-ui-userscript
+// @version      1.1.2
 // @description  Add invoice Order number beside Reference and replace native Email with Enhanced Email.
 // @match        https://oci-docker.tailddc3c3.ts.net/*
 // @run-at       document-idle
-// @updateURL    https://raw.githubusercontent.com/dlin316/manager-enhanced-email/main/manager-enhanced-email.user.js
-// @downloadURL  https://raw.githubusercontent.com/dlin316/manager-enhanced-email/main/manager-enhanced-email.user.js
+// @updateURL    https://raw.githubusercontent.com/dlin316/manager-ui-userscript/main/manager-enhanced-email.user.js
+// @downloadURL  https://raw.githubusercontent.com/dlin316/manager-ui-userscript/main/manager-enhanced-email.user.js
 // @grant        none
 // ==/UserScript==
 
