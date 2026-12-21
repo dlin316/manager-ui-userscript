@@ -1,4 +1,4 @@
-# Manager Enhanced Email
+# Manager UI Userscript
 
 Tampermonkey userscript for the Manager instance at `oci-docker.tailddc3c3.ts.net`.
 
@@ -11,6 +11,6 @@ Tampermonkey userscript for the Manager instance at `oci-docker.tailddc3c3.ts.ne
 
 Open the raw script URL while Tampermonkey is installed:
 
-https://raw.githubusercontent.com/dlin316/manager-enhanced-email/main/manager-enhanced-email.user.js
+https://raw.githubusercontent.com/dlin316/manager-ui-userscript/main/manager-enhanced-email.user.js
 
 Tampermonkey should show the install page. Updates use the script's `@updateURL` and `@downloadURL` metadata. You can also run **Check for userscript updates** in the Tampermonkey dashboard.
