@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Manager Enhanced Email
 // @namespace    https://github.com/dlin316/manager-enhanced-email
-// @version      1.1.0
+// @version      1.1.1
 // @description  Add invoice Order number beside Reference and replace native Email with Enhanced Email.
 // @match        https://oci-docker.tailddc3c3.ts.net/*
 // @run-at       document-idle
@@ -35,9 +35,8 @@
 
     const wrapper = document.createElement("div");
     wrapper.dataset.orderNumberNearReference = "";
-    const input = orderGroup.querySelector("input");
-    if (input) input.style.width = "120px";
 
+    // Keep Manager's inline width so the field follows its Small/Medium/Large setting.
     wrapper.append(orderGroup);
     referenceGroup.parentElement.after(wrapper);
   }
